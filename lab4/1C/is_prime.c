@@ -1,8 +1,5 @@
 #include "primes.h"
 #include <math.h>
-#include <stdbool.h>
-
-bool is_prime(unsigned x);
 
 bool is_prime(unsigned x) {
   if (x < 2) {

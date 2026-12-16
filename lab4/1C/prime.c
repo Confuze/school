@@ -1,7 +1,5 @@
 #include "primes.h"
 
-unsigned prime(unsigned x);
-
 unsigned prime(unsigned n) {
   unsigned primes[n];
   unsigned count = 0;

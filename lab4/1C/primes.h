@@ -1,5 +1,5 @@
-#ifndef PRIMES
-#define PRIMES
+#ifndef PRIMES_H
+#define PRIMES_H
 
 #include <stdbool.h>
 

@@ -25,7 +25,7 @@ def count_primes(s, n):
 
 
 def prime_numbers(n):
-    sieve = [False] * (n + 1)
+    sieve = [True] * (n + 1)
     compute_sieve(sieve, n)
     return count_primes(sieve, n)
 

@@ -7,7 +7,7 @@
 #define MAX_N 1000000
 
 static void compute_sieve(bool s[], unsigned n);
-static int count_primes(bool s[], unsigned n);
+static unsigned count_primes(bool s[], unsigned n);
 
 unsigned prime_numbers(unsigned n) {
   bool sieve[n+1];
@@ -18,7 +18,7 @@ unsigned prime_numbers(unsigned n) {
 static void compute_sieve(bool s[], unsigned n) {
   unsigned i,j;
   for (i = 2; i <= n; i++) s[i] = true;
-  for (i = 2; i <= n; i++) {
+  for (i = 2; i <= n / i; i++) {
     if (s[i]) {
       for(j=i*i; j <= n; j +=i) {
         s[j] = false;
@@ -27,11 +27,10 @@ static void compute_sieve(bool s[], unsigned n) {
   }
 }
 
-static int count_primes(bool s[], unsigned n) {
-  int i, c = 0;
-  for(i = 2; i <= (int) n; i++) {
+static unsigned count_primes(bool s[], unsigned n) {
+  unsigned i, c = 0;
+  for(i = 2; i <= n; i++) {
     if (s[i]) c++;
   }
   return c;
 }
-
