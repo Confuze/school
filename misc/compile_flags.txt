@@ -1,0 +1,7 @@
+-Wall
+-Wextra
+-pedantic
+-Wno-strict-prototypes
+-std=c17
+-lm
+-g
