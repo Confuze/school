@@ -1,6 +1,7 @@
 # Custom
 **/.obj/
-
+**/program
+__pycache__/
 
 # Prerequisites
 *.d

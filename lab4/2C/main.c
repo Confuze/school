@@ -9,8 +9,8 @@
 
 int main(int argc, char* argv[]) {
   for (int i = 1; i < argc; i++) {
-    int arg = atoi(argv[i]);
-    printf("totient(%d) = %d\n", arg, totient(arg));
+    unsigned arg = strtoul(argv[i], NULL, 10);
+    printf("totient(%u) = %u\n", arg, totient(arg));
   }
   
   return 0;

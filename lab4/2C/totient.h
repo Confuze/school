@@ -1,5 +1,5 @@
-#ifndef TOTIENT
-#define TOTIENT
+#ifndef TOTIENT_H
+#define TOTIENT_H
 
 unsigned totient(unsigned n);
 

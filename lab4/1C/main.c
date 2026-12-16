@@ -10,7 +10,8 @@ int main(int argc, char* argv[]) {
     return 1;
   }
 
-  unsigned x = atoi(argv[2]);
+  // atoi would be signed
+  unsigned x = strtoul(argv[2], NULL, 10);
   char* cmd = argv[1];
 
   if (strcmp(cmd, "pn") == 0) {
